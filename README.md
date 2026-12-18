@@ -157,20 +157,9 @@ Frontend runs at:
 
 Open the frontend URL in your browser.
 
-## 7. Screenshots and Demonstration
+## 7. Screenshots
 
-Add application screenshots here:
-
-- Dashboard
-- Task Management
-- Notes Management
-- Subject Management
-- Calendar
-- Analytics
-- Focus Timer
-- Settings
-
-**Live Demo:** Add deployment URL after deployment.
+added screenshots folder in the repo which includes all the sections screenshots.
 
 ## 8. AI Development Experience – CodeZero
 
